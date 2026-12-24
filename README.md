@@ -39,3 +39,13 @@ This is a prototype built using mock cloud billing data. The 10% savings figure 
 Author
 
 Bharath Kumar P
+
+
+Future Enhancements
+
+- Integrate real-time AWS and Azure billing data.
+- Implement complete FOCUS 1.0 data standardization.
+- Improve anomaly detection using machine learning techniques.
+- Develop automated cloud cost optimization alerts.
+- Test dashboard performance with larger billing datasets.
+- Explore ClickHouse and dbt for scalable data analytics.
