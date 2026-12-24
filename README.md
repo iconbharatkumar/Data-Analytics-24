@@ -49,3 +49,36 @@ Future Enhancements
 - Develop automated cloud cost optimization alerts.
 - Test dashboard performance with larger billing datasets.
 - Explore ClickHouse and dbt for scalable data analytics.
+
+
+Project Architecture
+
+The following diagram illustrates the workflow of the FinOpsFlow prototype.
+
+flowchart TD
+    A[AWS Mock Billing Data]
+    B[Azure Mock Billing Data]
+    C[Python and Pandas]
+    D[FOCUS-Inspired Normalization]
+    E[DuckDB SQL Analysis]
+    F[Anomaly Detection]
+    G[Unit Economics]
+    H[Plotly Interactive Dashboard]
+
+    A --> C
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    E --> G
+    F --> H
+    G --> H
+
+Architecture Description
+
+1. Data Sources: Sample AWS and Azure billing data.
+2. Data Processing: Python and Pandas combine and process billing records.
+3. Normalization: Billing fields are converted into a FOCUS-inspired structure.
+4. SQL Analysis: DuckDB performs cloud cost analysis.
+5. Analytics: Basic anomaly detection and unit economics calculations.
+6. Visualization: Plotly displays interactive cost analysis charts.
